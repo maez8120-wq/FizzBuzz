@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FizzBuzzApplication")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bdf4618a83eead291bd7fd43c57420bc546912b1")]
 [assembly: System.Reflection.AssemblyProductAttribute("FizzBuzzApplication")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FizzBuzzApplication")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
